@@ -43,11 +43,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/koverai"
+    "url": "https://github.com/yash586/koverai.git"
   },
-  "homepage": "https://github.com/your-username/koverai#readme",
+  "homepage": "https://github.com/yash586/koverai#readme",
   "bugs": {
-    "url": "https://github.com/your-username/koverai/issues"
+    "url": "https://github.com/yash586/koverai/issues"
   },
   "dependencies": {
     "chalk": "^4.1.2",
