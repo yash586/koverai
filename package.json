@@ -1,0 +1,64 @@
+{
+  "name": "koverai",
+  "version": "1.0.0",
+  "description": "Zero-config, AI-powered test generation & coverage scoring. Auto-detects your framework, generates unit & integration tests, and reports coverage — no test code required.",
+  "main": "src/index.js",
+  "bin": {
+    "koverai": "./bin/koverai.js"
+  },
+  "scripts": {
+    "test": "node bin/koverai.js run",
+    "postinstall": "node scripts/postinstall.js || true",
+    "lint": "echo \"No linting configured yet\""
+  },
+  "keywords": [
+    "testing",
+    "ai",
+    "test-generation",
+    "coverage",
+    "zero-config",
+    "react",
+    "vue",
+    "angular",
+    "svelte",
+    "nodejs",
+    "java",
+    "typescript",
+    "ruby-on-rails",
+    "unit-testing",
+    "integration-testing",
+    "claude",
+    "openai",
+    "gemini"
+  ],
+  "author": "Yash Kalan",
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "src/",
+    "scripts/",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/koverai"
+  },
+  "homepage": "https://github.com/your-username/koverai#readme",
+  "bugs": {
+    "url": "https://github.com/your-username/koverai/issues"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "glob": "^10.3.10",
+    "ora": "^5.4.1",
+    "cosmiconfig": "^9.0.0",
+    "table": "^6.8.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
